@@ -1,0 +1,17 @@
+.env
+
+# Vector store data
+.chromadb/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Poetry
+poetry.loc
+
+
+# Virtual environments
+.venv/
+venv
