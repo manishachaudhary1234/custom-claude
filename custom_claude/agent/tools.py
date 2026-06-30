@@ -1,7 +1,7 @@
 from langchain.tools import tool
 
 
-from custom_claude.context.retrievers.semantic_chroma import retrieve
+from custom_claude.context.retrievers.factory import get_retriever
 from custom_claude.observability.logger import get_logger
 
 
@@ -15,6 +15,7 @@ def search_codebase(query: str) -> str:
    Use this tool whenever you need to find code related to a question.
    """
    logger.info(f"Tool called: search_codebase with query: {query}")
+   retrieve = get_retriever()
    chunks = retrieve(query, k=5)
 
 
